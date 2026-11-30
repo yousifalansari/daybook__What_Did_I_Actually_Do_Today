@@ -1,3 +1,4 @@
+## Daybook
 # What Did I Actually Do Today?
 
 A private daily activity journal with a time distribution chart and an hour-by-hour timeline. Each account sees only its own activities.
